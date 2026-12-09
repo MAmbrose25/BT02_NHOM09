@@ -17,7 +17,6 @@ import java.util.concurrent.Executors;
  * Server TCP cua nhom: nhan HELLO, tra HELLO_ACK (giu nguyen so thu tu va
  * thoi diem gui) de client do thoi gian bat tay va RTT cua TCP.
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
  */
 public class TcpEchoServer {
 
@@ -26,8 +25,10 @@ public class TcpEchoServer {
     public static final byte HELLO_ACK = 0x02;
     public static final byte ERROR = 0x7F;
 
+    // true: in dong "Client ... da ngat ket noi"; false: khong in
+    private static final boolean IN_LOG_NGAT_KET_NOI = false;
+
     public static void main(String[] args) throws Exception {
-        System.out.println("Sinh vien: Vo Ngoc Duc Manh - MSSV: 2380601321 - Lop: 23DTHE5");
         System.out.println("TCP Echo Server (nhom 09) dang lang nghe cong " + Protocol.CONG_TCP);
 
         ExecutorService pool = Executors.newCachedThreadPool();   // moi client 1 luong
@@ -74,7 +75,10 @@ public class TcpEchoServer {
                 System.out.println(LocalTime.now() + " " + nguon + " loai=" + loai + " seq=" + seq);
             }
         } catch (EOFException e) {
-            System.out.println(LocalTime.now() + " Client " + nguon + " da ngat ket noi");
+            // Client dong ket noi la binh thuong, chi in khi bat IN_LOG_NGAT_KET_NOI
+            if (IN_LOG_NGAT_KET_NOI) {
+                System.out.println(LocalTime.now() + " Client " + nguon + " da ngat ket noi");
+            }
         } catch (IOException e) {
             System.out.println(LocalTime.now() + " Loi voi " + nguon + ": " + e.getMessage());
         }

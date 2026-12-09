@@ -12,7 +12,7 @@ import java.util.Scanner;
  * Cong cu phan giai ten mien: lay toan bo dia chi bang getAllByName,
  * tach rieng IPv4 va IPv6, va phan giai nguoc tu IP ra ten.
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ * 
  */
 public class DnsTool {
 

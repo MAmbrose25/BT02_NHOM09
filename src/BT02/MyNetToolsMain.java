@@ -8,12 +8,11 @@ import java.util.Scanner;
  * Menu chinh cua MyNetTools: gom cac chuc nang phan giai ten, quet cong,
  * UDP ping, lay dia chi public va do bat tay TCP.
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ *
  */
 public class MyNetToolsMain {
 
     public static void main(String[] args) throws Exception {
-        System.out.println("Sinh vien: Vo Ngoc Duc Manh - MSSV: 2380601321 - Lop: 23DTHE5");
         System.out.println("MyNetTools - nhom 09 (TCP " + Protocol.CONG_TCP
                 + ", UDP " + Protocol.CONG_UDP + ", dinh danh " + Protocol.MA_NHOM + ")");
 

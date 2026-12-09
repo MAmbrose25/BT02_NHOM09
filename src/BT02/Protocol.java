@@ -7,7 +7,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * Lop dung chung: cac hang so va ham tao/kiem tra goi tin cua nhom 09.
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ *
  */
 public class Protocol {
 

@@ -17,7 +17,7 @@ import java.util.concurrent.Future;
  * Quet cong TCP bang Socket.connect co timeout. Phan loai MO / DONG / BI LOC
  * va do thoi gian bat tay (ms). Co hai che do: tuan tu va song song.
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ *
  */
 public class PortScanner {
 

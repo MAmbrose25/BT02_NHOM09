@@ -17,7 +17,6 @@ import java.util.Scanner;
  * tinh RTT nho nhat/trung binh/lon nhat, jitter va ti le mat goi.
  * Co them ham hoi dia chi IP:cong cong khai (kieu STUN).
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
  */
 public class UdpPing {
 

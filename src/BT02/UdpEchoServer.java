@@ -9,12 +9,11 @@ import java.time.LocalTime;
  * Server UDP cua nhom: tra PONG cho PING va tra dia chi IP:cong ma server
  * nhin thay cho WHOAMI_REQ (nguyen ly cua STUN).
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ * 
  */
 public class UdpEchoServer {
 
     public static void main(String[] args) throws Exception {
-        System.out.println("Sinh vien: Vo Ngoc Duc Manh - MSSV: 2380601321 - Lop: 23DTHE5");
         System.out.println("UDP Echo Server (nhom 09) dang lang nghe cong " + Protocol.CONG_UDP);
 
         try (DatagramSocket socket = new DatagramSocket(Protocol.CONG_UDP)) {

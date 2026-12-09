@@ -17,7 +17,7 @@ import java.util.List;
  * Client TCP do thoi gian bat tay (connect) va RTT cua thong diep HELLO/HELLO_ACK
  * toi TcpEchoServer. Moi lan do dung mot ket noi moi. Ghi log CSV.
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ * 
  */
 public class TcpHandshakeClient {
 

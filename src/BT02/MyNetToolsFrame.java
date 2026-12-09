@@ -32,7 +32,7 @@ import javax.swing.UIManager;
  * Giao dien JFrame cua MyNetTools: gom cac chuc nang vao cac tab,
  * ket qua hien thi trong vung log (System.out duoc chuyen huong vao day).
  *
- * @author Võ Ngọc Đức Mạnh - MSSV: 2380601321 - Lớp: 23DTHE5
+ * 
  */
 public class MyNetToolsFrame extends JFrame {
 
@@ -313,7 +313,7 @@ public class MyNetToolsFrame extends JFrame {
     }
 
     public static void main(String[] args) {
-        System.out.println("Sinh vien: Vo Ngoc Duc Manh - MSSV: 2380601321 - Lop: 23DTHE5");
+        System.out.println("");
         try {
             UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
         } catch (Exception e) {
